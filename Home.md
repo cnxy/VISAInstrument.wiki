@@ -22,4 +22,4 @@ https://github.com/cnxy/VISAInstrument/releases/tag/1.0.0.0
 支持常见的USB接口编程，一般地址类似为“TCPIP0::34465A-01899::inst0::INSTR”或“TCPIP0::192.168.0.26::INSTR”
 
 ### 运行界面
-![image](https://github.com/cnxy/VISAInstrument/blob/master/VISAInstrument/pic.png)
+![InstrumentVISA](https://github.com/cnxy/VISAInstrument/blob/master/VISAInstrument/pic.png)
